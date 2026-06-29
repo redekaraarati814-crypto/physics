@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hospital Management System</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f4f7fa;
+}
+
+header{
+background:#0077b6;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#023e8a;
+padding:10px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+gap:20px;
+margin:0;
+padding:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+main{
+padding:20px;
+}
+
+section,article,aside{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px lightgray;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table,th,td{
+border:1px solid black;
+}
+
+th{
+background:#0077b6;
+color:white;
+}
+
+th,td{
+padding:10px;
+text-align:center;
+}
+
+input,select,textarea{
+width:100%;
+padding:8px;
+margin:5px 0;
+}
+
+input[type=submit]{
+background:green;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+footer{
+background:#023e8a;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>City Care Hospital</h1>
+
+<img src="https://via.placeholder.com/100" alt="Hospital Logo">
+
+<p>Emergency Contact : +91 9876543210</p>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Doctors</a></li>
+<li><a href="#">Appointments</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<main>
+
+<section>
+
+<h2>Doctor Information</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Photo</th>
+<th>Name</th>
+<th>Specialization</th>
+<th>Experience</th>
+<th>Available Time</th>
+<th>Fee</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Sharma</td>
+<td>Cardiologist</td>
+<td>10 Years</td>
+<td>10AM-2PM</td>
+<td>₹500</td>
+</tr>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Patil</td>
+<td>Neurologist</td>
+<td>8 Years</td>
+<td>11AM-4PM</td>
+<td>₹600</td>
+</tr>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Khan</td>
+<td>Dermatologist</td>
+<td>7 Years</td>
+<td>9AM-1PM</td>
+<td>₹400</td>
+</tr>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Singh</td>
+<td>Pediatrician</td>
+<td>12 Years</td>
+<td>10AM-3PM</td>
+<td>₹500</td>
+</tr>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Joshi</td>
+<td>Orthopedic</td>
+<td>15 Years</td>
+<td>9AM-2PM</td>
+<td>₹700</td>
+</tr>
+
+<tr>
+<td><img src="https://via.placeholder.com/80"></td>
+<td>Dr. Mehta</td>
+<td>ENT Specialist</td>
+<td>9 Years</td>
+<td>12PM-5PM</td>
+<td>₹450</td>
+</tr>
+
+</tbody>
+
+<tfoot>
+<tr>
+<td colspan="6">Total Doctors : 6</td>
+</tr>
+</tfoot>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>Appointment Booking Form</h2>
+
+<form>
+
+<input type="text" placeholder="Patient Name" maxlength="30" required>
+
+<input type="number" placeholder="Age" min="1" max="100" required>
+
+<select required>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<input type="text" placeholder="Blood Group" required>
+
+<input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+<input type="email" placeholder="Email" required>
+
+<select required>
+<option>Select Doctor</option>
+<option>Dr. Sharma</option>
+<option>Dr. Patil</option>
+<option>Dr. Khan</option>
+</select>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<textarea placeholder="Symptoms"></textarea>
+
+<input type="file">
+
+<input type="submit" value="Book Appointment">
+
+</form>
+
+</section>
+
+<section>
+
+<h2>Emergency Services</h2>
+
+<ol>
+<li>24x7 Ambulance</li>
+<li>Emergency Surgery</li>
+<li>ICU Facility</li>
+<li>Blood Bank</li>
+</ol>
+
+<h3>Departments</h3>
+
+<ul>
+<li>Cardiology</li>
+<li>Neurology</li>
+<li>Orthopedics</li>
+<li>ENT</li>
+<li>Dermatology</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Hospital Multimedia</h2>
+
+<h3>Hospital Introduction Video</h3>
+
+<iframe
+width="560"
+height="315"
+src="https://www.youtube.com/embed/TiP7aantnvE"
+allowfullscreen>
+</iframe>
+
+<h3>Doctor Audio Message</h3>
+
+<audio controls>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<h3>Google Map</h3>
+
+<iframe
+src="https://www.google.com/maps?q=Sangli,Maharashtra&output=embed"
+width="600"
+height="300"
+style="border:0;">
+</iframe>
+
+</section>
+
+<article>
+
+<h2>Hospital Information</h2>
+
+<details>
+<summary>Click To View Details</summary>
+<p>Best Multi-Speciality Hospital In Sangli.</p>
+</details>
+
+<figure>
+<img src="https://via.placeholder.com/300x200">
+<figcaption>Hospital Building</figcaption>
+</figure>
+
+<p>
+<abbr title="World Health Organization">WHO</abbr>
+Approved Hospital
+</p>
+
+</article>
+
+<aside>
+
+<h2>Patient Health Report</h2>
+
+<p>Recovery Percentage</p>
+<progress value="85" max="100"></progress>
+
+<p>Oxygen Level</p>
+<meter value="95" min="0" max="100"></meter>
+
+<p>Health Score</p>
+<meter value="88" min="0" max="100"></meter>
+
+</aside>
+
+</main>
+
+<footer>
+
+<p>Emergency Helpline : 108</p>
+
+<p>
+Email :
+<a href="mailto:hospital@gmail.com" style="color:white;">
+hospital@gmail.com
+</a>
+</p>
+
+<p>Facebook | Instagram | Twitter</p>
+
+<p>© 2026 City Care Hospital</p>
+
+</footer>
+
+</body>
+</html>
+```
